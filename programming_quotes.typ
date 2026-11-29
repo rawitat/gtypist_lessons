@@ -746,7 +746,7 @@ S:All race conditions, deadlock conditions, and concurrent update problems
 
 *:G4_17
 I:[17] Alan Turing
-S:Up to a point, it is better to just let the snags [bugs] be there than to spend
+S:Up to a point, it is better to just let the snags be there than to spend
  :such time in design that there are none.
 
 *:G4_18
